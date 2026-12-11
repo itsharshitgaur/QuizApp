@@ -1,0 +1,500 @@
+Hard|Solve for x: 7x + 30 = 90|10|7|9|8|4
+Easy|What is the result of 12 + 41?|54|53|55|52|2
+Medium|Which number is divisible by 2 among the options?|46|45|44|47|3
+Easy|What is the result of 23 + 45?|69|67|70|68|4
+Hard|Solve for x: 5x + 23 = 10|-2|-3|-4|-1|2
+Hard|Solve for x: 9x + 33 = 21|0|-2|-3|-1|2
+Medium|Which number is divisible by 4 among the options?|39|37|36|38|3
+Easy|What is the result of 9 + 17?|26|28|25|27|1
+Hard|Solve for x: 9x + 8 = 26|2|4|3|1|1
+Medium|Which number is divisible by 4 among the options?|17|18|16|19|3
+Hard|Solve for x: 5x + 19 = 10|0|-3|-1|-2|4
+Medium|Which number is divisible by 3 among the options?|48|51|50|49|1
+Hard|Solve for x: 1x + 45 = 99|55|56|53|54|4
+Medium|Which number is divisible by 9 among the options?|21|20|18|19|3
+Hard|Solve for x: 3x + 6 = 41|13|10|12|11|4
+Medium|Which number is divisible by 7 among the options?|50|49|52|51|2
+Hard|Solve for x: 2x + 19 = 65|25|23|22|24|2
+Hard|Solve for x: 2x + 23 = 89|32|33|35|34|2
+Easy|What is the result of 45 + 45?|89|92|90|91|3
+Easy|What is the result of 46 + 34?|79|80|81|82|2
+Medium|Which number is divisible by 2 among the options?|61|59|58|60|3
+Hard|Solve for x: 7x + 33 = 95|7|10|8|9|3
+Medium|Which number is divisible by 2 among the options?|14|15|12|13|3
+Medium|Which number is divisible by 9 among the options?|65|63|64|66|2
+Medium|Which number is divisible by 5 among the options?|90|93|91|92|1
+Easy|What is the result of 20 + 8?|30|29|28|27|3
+Hard|Solve for x: 1x + 4 = 13|10|8|11|9|4
+Hard|Solve for x: 8x + 46 = 61|0|2|3|1|4
+Medium|Which number is divisible by 7 among the options?|37|38|35|36|3
+Easy|What is the result of 45 + 22?|67|66|69|68|1
+Easy|What is the result of 45 + 35?|80|81|79|82|1
+Hard|Solve for x: 7x + 24 = 79|6|7|8|9|2
+Medium|Which number is divisible by 5 among the options?|27|28|25|26|3
+Easy|What is the result of 37 + 46?|83|84|82|85|1
+Hard|Solve for x: 6x + 12 = 20|2|1|3|0|2
+Easy|What is the result of 41 + 20?|62|60|63|61|4
+Easy|What is the result of 33 + 46?|80|81|79|78|3
+Easy|What is the result of 43 + 9?|51|54|52|53|3
+Medium|Which number is divisible by 10 among the options?|93|92|90|91|3
+Hard|Solve for x: 5x + 33 = 70|9|6|7|8|3
+Easy|What is the result of 46 + 4?|50|49|52|51|1
+Medium|Which number is divisible by 3 among the options?|33|30|32|31|2
+Easy|What is the result of 7 + 49?|55|58|56|57|3
+Medium|Which number is divisible by 6 among the options?|62|63|61|60|4
+Medium|Which number is divisible by 10 among the options?|62|60|61|63|2
+Easy|What is the result of 9 + 17?|25|28|27|26|4
+Easy|What is the result of 42 + 40?|81|83|82|84|3
+Medium|Which number is divisible by 9 among the options?|10|11|12|9|4
+Medium|Which number is divisible by 6 among the options?|31|30|33|32|2
+Hard|Solve for x: 1x + 4 = 83|81|79|80|78|2
+Hard|Solve for x: 1x + 48 = 32|-16|-17|-15|-14|1
+Medium|Which number is divisible by 10 among the options?|10|11|13|12|1
+Medium|Which number is divisible by 3 among the options?|62|63|61|60|4
+Hard|Solve for x: 6x + 29 = 87|11|8|10|9|4
+Easy|What is the result of 37 + 6?|44|43|45|42|2
+Hard|Solve for x: 10x + 48 = 75|2|1|4|3|1
+Hard|Solve for x: 2x + 19 = 32|6|8|5|7|1
+Easy|What is the result of 44 + 30?|75|76|74|73|3
+Medium|Which number is divisible by 7 among the options?|78|80|77|79|3
+Hard|Solve for x: 8x + 13 = 36|3|1|4|2|4
+Medium|Which number is divisible by 10 among the options?|91|93|92|90|4
+Easy|What is the result of 6 + 16?|21|23|22|24|3
+Easy|What is the result of 40 + 18?|60|58|57|59|2
+Easy|What is the result of 35 + 11?|47|46|48|45|2
+Hard|Solve for x: 1x + 13 = 78|65|66|64|67|1
+Hard|Solve for x: 5x + 14 = 52|9|6|7|8|3
+Hard|Solve for x: 8x + 36 = 20|0|-2|-1|-3|2
+Hard|Solve for x: 9x + 22 = 26|0|1|2|-1|1
+Medium|Which number is divisible by 3 among the options?|20|18|21|19|2
+Easy|What is the result of 9 + 14?|25|22|24|23|4
+Medium|Which number is divisible by 5 among the options?|97|96|95|98|3
+Hard|Solve for x: 10x + 35 = 29|-2|-1|0|1|2
+Hard|Solve for x: 6x + 17 = 79|9|11|12|10|4
+Easy|What is the result of 42 + 18?|60|61|59|62|1
+Medium|Which number is divisible by 7 among the options?|66|63|65|64|2
+Easy|What is the result of 11 + 22?|32|35|33|34|3
+Hard|Solve for x: 8x + 10 = 8|-1|1|0|-2|1
+Easy|What is the result of 49 + 12?|61|60|62|63|1
+Medium|Which number is divisible by 7 among the options?|24|23|22|21|4
+Hard|Solve for x: 2x + 47 = 19|-14|-15|-13|-12|1
+Medium|Which number is divisible by 10 among the options?|11|13|10|12|3
+Medium|Which number is divisible by 2 among the options?|78|79|77|76|4
+Hard|Solve for x: 6x + 9 = 68|9|11|8|10|1
+Medium|Which number is divisible by 7 among the options?|86|87|84|85|3
+Easy|What is the result of 42 + 36?|77|80|79|78|4
+Medium|Which number is divisible by 2 among the options?|35|34|33|32|4
+Easy|What is the result of 46 + 3?|51|50|49|48|3
+Easy|What is the result of 13 + 34?|48|46|47|49|3
+Hard|Solve for x: 3x + 28 = 8|-5|-6|-8|-7|4
+Easy|What is the result of 26 + 1?|29|26|28|27|4
+Easy|What is the result of 7 + 24?|32|31|33|30|2
+Easy|What is the result of 19 + 27?|45|46|48|47|2
+Hard|Solve for x: 7x + 34 = 7|-4|-5|-2|-3|1
+Hard|Solve for x: 3x + 43 = 2|-14|-12|-15|-13|1
+Easy|What is the result of 16 + 40?|56|55|58|57|1
+Hard|Solve for x: 1x + 3 = 56|52|55|53|54|3
+Easy|What is the result of 16 + 47?|63|65|62|64|1
+Easy|What is the result of 3 + 26?|31|28|30|29|4
+Medium|Which number is divisible by 10 among the options?|33|31|30|32|3
+Easy|What is the result of 38 + 18?|55|58|57|56|4
+Hard|Solve for x: 10x + 35 = 14|-1|-2|-4|-3|4
+Hard|Solve for x: 3x + 28 = 47|6|7|8|5|1
+Hard|Solve for x: 9x + 21 = 26|2|-1|0|1|3
+Easy|What is the result of 40 + 34?|73|75|76|74|4
+Medium|Which number is divisible by 8 among the options?|25|26|27|24|4
+Medium|Which number is divisible by 2 among the options?|36|35|37|34|4
+Easy|What is the result of 26 + 29?|57|54|55|56|3
+Easy|What is the result of 19 + 36?|56|54|57|55|4
+Hard|Solve for x: 9x + 5 = 41|5|3|6|4|4
+Medium|Which number is divisible by 9 among the options?|64|66|65|63|4
+Easy|What is the result of 38 + 16?|53|55|56|54|4
+Easy|What is the result of 7 + 42?|50|51|49|48|3
+Hard|Solve for x: 6x + 41 = 50|1|0|3|2|1
+Hard|Solve for x: 5x + 47 = 74|7|5|6|4|2
+Hard|Solve for x: 10x + 38 = 92|7|5|4|6|2
+Hard|Solve for x: 1x + 13 = 47|36|34|35|33|2
+Hard|Solve for x: 6x + 45 = 29|-3|-4|-1|-2|1
+Medium|Which number is divisible by 8 among the options?|42|41|40|43|3
+Hard|Solve for x: 7x + 3 = 53|9|7|6|8|2
+Easy|What is the result of 15 + 5?|20|22|19|21|1
+Hard|Solve for x: 4x + 30 = 86|16|13|15|14|4
+Hard|Solve for x: 6x + 40 = 85|6|9|8|7|4
+Medium|Which number is divisible by 10 among the options?|53|50|51|52|2
+Easy|What is the result of 50 + 4?|55|53|54|56|3
+Medium|Which number is divisible by 4 among the options?|25|24|27|26|2
+Easy|What is the result of 41 + 28?|71|68|69|70|3
+Hard|Solve for x: 10x + 38 = 89|5|6|7|4|1
+Easy|What is the result of 21 + 24?|44|46|45|47|3
+Hard|Solve for x: 10x + 44 = 12|-4|-2|-5|-3|1
+Hard|Solve for x: 2x + 47 = 5|-22|-20|-21|-19|3
+Easy|What is the result of 4 + 24?|27|29|28|30|3
+Medium|Which number is divisible by 10 among the options?|10|13|11|12|1
+Medium|Which number is divisible by 3 among the options?|39|40|42|41|1
+Easy|What is the result of 6 + 20?|27|25|26|28|3
+Medium|Which number is divisible by 7 among the options?|70|72|71|73|1
+Hard|Solve for x: 8x + 22 = 93|7|9|10|8|4
+Easy|What is the result of 43 + 9?|53|54|52|51|3
+Easy|What is the result of 49 + 19?|70|68|67|69|2
+Medium|Which number is divisible by 6 among the options?|19|18|20|21|2
+Easy|What is the result of 15 + 20?|34|35|37|36|2
+Easy|What is the result of 35 + 32?|67|66|69|68|1
+Hard|Solve for x: 2x + 5 = 89|41|44|42|43|3
+Medium|Which number is divisible by 6 among the options?|55|57|56|54|4
+Easy|What is the result of 24 + 19?|45|43|42|44|2
+Medium|Which number is divisible by 8 among the options?|51|50|49|48|4
+Easy|What is the result of 12 + 40?|54|51|53|52|4
+Easy|What is the result of 45 + 47?|94|93|91|92|4
+Hard|Solve for x: 9x + 1 = 78|9|7|8|10|3
+Easy|What is the result of 13 + 31?|44|43|45|46|1
+Medium|Which number is divisible by 7 among the options?|17|14|16|15|2
+Easy|What is the result of 8 + 3?|13|11|12|10|2
+Easy|What is the result of 9 + 19?|29|27|28|30|3
+Medium|Which number is divisible by 8 among the options?|74|72|73|75|2
+Medium|Which number is divisible by 9 among the options?|91|90|92|93|2
+Easy|What is the result of 13 + 27?|42|40|41|39|2
+Hard|Solve for x: 7x + 32 = 39|2|0|1|3|3
+Easy|What is the result of 43 + 18?|61|60|62|63|1
+Easy|What is the result of 4 + 33?|38|36|39|37|4
+Medium|Which number is divisible by 3 among the options?|84|83|82|81|4
+Hard|Solve for x: 10x + 32 = 27|-2|0|1|-1|4
+Medium|Which number is divisible by 4 among the options?|76|78|77|79|1
+Hard|Solve for x: 1x + 44 = 62|17|20|18|19|3
+Medium|Which number is divisible by 2 among the options?|28|29|31|30|1
+Easy|What is the result of 46 + 35?|81|83|82|80|1
+Easy|What is the result of 26 + 38?|63|66|65|64|4
+Hard|Solve for x: 7x + 42 = 71|5|4|6|3|2
+Hard|Solve for x: 6x + 29 = 92|12|11|10|9|3
+Hard|Solve for x: 9x + 26 = 42|3|1|0|2|2
+Easy|What is the result of 44 + 10?|53|54|56|55|2
+Medium|Which number is divisible by 9 among the options?|48|46|47|45|4
+Medium|Which number is divisible by 7 among the options?|72|71|70|73|3
+Easy|What is the result of 44 + 49?|94|92|95|93|4
+Medium|Which number is divisible by 5 among the options?|53|52|51|50|4
+Hard|Solve for x: 5x + 38 = 68|6|8|5|7|1
+Medium|Which number is divisible by 6 among the options?|44|45|43|42|4
+Medium|Which number is divisible by 10 among the options?|83|81|82|80|4
+Medium|Which number is divisible by 9 among the options?|64|66|63|65|3
+Medium|Which number is divisible by 5 among the options?|37|35|38|36|2
+Easy|What is the result of 40 + 44?|85|86|84|83|3
+Easy|What is the result of 41 + 4?|47|46|45|44|3
+Easy|What is the result of 31 + 45?|75|77|76|78|3
+Easy|What is the result of 18 + 7?|26|25|24|27|2
+Medium|Which number is divisible by 5 among the options?|91|92|90|93|3
+Easy|What is the result of 1 + 41?|44|41|43|42|4
+Easy|What is the result of 25 + 18?|42|44|43|45|3
+Medium|Which number is divisible by 5 among the options?|85|88|87|86|1
+Hard|Solve for x: 5x + 37 = 32|1|-2|0|-1|4
+Hard|Solve for x: 2x + 7 = 97|47|46|45|44|3
+Hard|Solve for x: 9x + 9 = 81|7|9|8|10|3
+Hard|Solve for x: 4x + 44 = 72|6|8|9|7|4
+Hard|Solve for x: 10x + 45 = 94|4|5|3|6|1
+Hard|Solve for x: 10x + 28 = 8|-2|-1|-3|0|1
+Hard|Solve for x: 10x + 43 = 75|4|2|5|3|4
+Medium|Which number is divisible by 9 among the options?|72|73|75|74|1
+Easy|What is the result of 22 + 22?|45|43|44|46|3
+Hard|Solve for x: 9x + 30 = 67|4|6|5|3|1
+Easy|What is the result of 22 + 45?|67|68|69|66|1
+Hard|Solve for x: 10x + 49 = 23|-1|-2|-3|-4|3
+Hard|Solve for x: 7x + 47 = 68|2|5|4|3|4
+Hard|Solve for x: 7x + 43 = 39|-2|0|-1|1|3
+Hard|Solve for x: 8x + 43 = 57|3|0|1|2|3
+Easy|What is the result of 46 + 39?|87|86|84|85|4
+Easy|What is the result of 38 + 2?|40|41|42|39|1
+Easy|What is the result of 13 + 29?|41|42|43|44|2
+Easy|What is the result of 40 + 30?|71|69|72|70|4
+Easy|What is the result of 32 + 15?|46|49|47|48|3
+Easy|What is the result of 3 + 21?|25|24|23|26|2
+Hard|Solve for x: 4x + 23 = 45|7|5|6|4|2
+Easy|What is the result of 50 + 24?|74|75|76|73|1
+Easy|What is the result of 8 + 26?|35|34|33|36|2
+Easy|What is the result of 25 + 4?|29|30|31|28|1
+Easy|What is the result of 28 + 16?|43|44|45|46|2
+Medium|Which number is divisible by 4 among the options?|84|86|87|85|1
+Hard|Solve for x: 3x + 31 = 2|-8|-10|-9|-11|2
+Easy|What is the result of 36 + 43?|80|78|79|81|3
+Hard|Solve for x: 2x + 15 = 9|-3|-1|-4|-2|1
+Easy|What is the result of 38 + 42?|79|80|82|81|2
+Medium|Which number is divisible by 10 among the options?|50|52|51|53|1
+Hard|Solve for x: 5x + 47 = 47|2|0|1|-1|2
+Easy|What is the result of 17 + 27?|43|45|46|44|4
+Medium|Which number is divisible by 2 among the options?|70|68|69|71|2
+Medium|Which number is divisible by 4 among the options?|26|24|25|27|2
+Hard|Solve for x: 7x + 6 = 68|8|10|9|7|1
+Hard|Solve for x: 6x + 23 = 15|-2|0|-1|-3|1
+Easy|What is the result of 14 + 11?|25|27|24|26|1
+Hard|Solve for x: 9x + 33 = 27|1|-1|-2|0|2
+Hard|Solve for x: 10x + 33 = 4|-3|-2|-4|-1|1
+Hard|Solve for x: 6x + 38 = 52|3|4|1|2|4
+Hard|Solve for x: 10x + 34 = 13|-3|-1|-2|-4|1
+Hard|Solve for x: 3x + 37 = 77|15|12|13|14|3
+Hard|Solve for x: 4x + 13 = 78|16|15|18|17|1
+Medium|Which number is divisible by 3 among the options?|45|42|44|43|2
+Hard|Solve for x: 2x + 5 = 6|0|1|2|-1|1
+Medium|Which number is divisible by 4 among the options?|22|20|23|21|2
+Easy|What is the result of 4 + 21?|27|24|25|26|3
+Easy|What is the result of 30 + 28?|60|59|57|58|4
+Medium|Which number is divisible by 3 among the options?|21|24|22|23|1
+Easy|What is the result of 42 + 50?|92|93|91|94|1
+Hard|Solve for x: 4x + 3 = 5|2|0|-1|1|2
+Easy|What is the result of 49 + 19?|69|67|68|70|3
+Hard|Solve for x: 7x + 43 = 24|-3|-4|-2|-1|1
+Easy|What is the result of 33 + 40?|75|73|72|74|2
+Easy|What is the result of 17 + 2?|21|18|19|20|3
+Hard|Solve for x: 8x + 23 = 88|7|9|10|8|4
+Medium|Which number is divisible by 5 among the options?|53|51|52|50|4
+Medium|Which number is divisible by 4 among the options?|50|51|49|48|4
+Hard|Solve for x: 6x + 38 = 54|2|3|1|4|1
+Hard|Solve for x: 6x + 14 = 92|12|13|14|15|2
+Easy|What is the result of 27 + 22?|50|51|48|49|4
+Medium|Which number is divisible by 10 among the options?|61|62|63|60|4
+Easy|What is the result of 29 + 11?|39|40|41|42|2
+Medium|Which number is divisible by 3 among the options?|97|99|98|96|4
+Medium|Which number is divisible by 9 among the options?|66|64|65|63|4
+Easy|What is the result of 22 + 8?|31|30|29|32|2
+Hard|Solve for x: 5x + 22 = 15|0|-2|-1|-3|2
+Medium|Which number is divisible by 8 among the options?|64|65|67|66|1
+Easy|What is the result of 17 + 14?|30|31|32|33|2
+Medium|Which number is divisible by 8 among the options?|49|51|50|48|4
+Hard|Solve for x: 1x + 45 = 15|-31|-29|-30|-28|3
+Hard|Solve for x: 7x + 35 = 37|1|0|2|-1|2
+Easy|What is the result of 16 + 14?|31|32|29|30|4
+Hard|Solve for x: 7x + 48 = 64|1|2|4|3|2
+Hard|Solve for x: 5x + 31 = 97|14|12|13|15|3
+Easy|What is the result of 31 + 8?|38|40|39|41|3
+Medium|Which number is divisible by 4 among the options?|100|101|103|102|1
+Medium|Which number is divisible by 4 among the options?|55|52|54|53|2
+Hard|Solve for x: 6x + 9 = 16|1|2|3|0|1
+Medium|Which number is divisible by 4 among the options?|62|63|60|61|3
+Easy|What is the result of 37 + 11?|49|48|47|50|2
+Medium|Which number is divisible by 5 among the options?|91|92|93|90|4
+Hard|Solve for x: 3x + 4 = 4|1|0|-1|2|2
+Easy|What is the result of 33 + 23?|55|56|58|57|2
+Hard|Solve for x: 5x + 26 = 18|0|-3|-2|-1|3
+Easy|What is the result of 7 + 45?|53|52|54|51|2
+Hard|Solve for x: 1x + 29 = 100|71|70|73|72|1
+Easy|What is the result of 19 + 38?|57|58|59|56|1
+Easy|What is the result of 35 + 7?|42|44|41|43|1
+Medium|Which number is divisible by 8 among the options?|72|75|73|74|1
+Hard|Solve for x: 8x + 41 = 51|0|1|2|3|2
+Easy|What is the result of 4 + 41?|45|44|47|46|1
+Easy|What is the result of 2 + 14?|18|15|16|17|3
+Hard|Solve for x: 8x + 49 = 98|7|5|6|8|3
+Easy|What is the result of 36 + 44?|81|80|79|82|2
+Easy|What is the result of 18 + 24?|44|43|42|41|3
+Hard|Solve for x: 8x + 25 = 36|2|0|1|3|3
+Hard|Solve for x: 3x + 28 = 39|4|5|3|2|3
+Medium|Which number is divisible by 5 among the options?|72|71|73|70|4
+Hard|Solve for x: 1x + 8 = 32|23|26|24|25|3
+Easy|What is the result of 49 + 19?|69|67|68|70|3
+Medium|Which number is divisible by 3 among the options?|58|59|60|57|4
+Easy|What is the result of 27 + 16?|45|44|43|42|3
+Medium|Which number is divisible by 5 among the options?|23|20|22|21|2
+Medium|Which number is divisible by 7 among the options?|80|77|78|79|2
+Hard|Solve for x: 8x + 22 = 62|4|5|7|6|2
+Medium|Which number is divisible by 7 among the options?|72|71|70|73|3
+Medium|Which number is divisible by 4 among the options?|36|38|37|39|1
+Hard|Solve for x: 5x + 10 = 39|4|7|6|5|4
+Hard|Solve for x: 9x + 38 = 21|-1|-3|-2|0|3
+Medium|Which number is divisible by 3 among the options?|80|81|78|79|3
+Hard|Solve for x: 4x + 40 = 9|-9|-8|-6|-7|2
+Medium|Which number is divisible by 4 among the options?|19|16|17|18|2
+Medium|Which number is divisible by 5 among the options?|38|35|36|37|2
+Easy|What is the result of 45 + 22?|68|66|67|69|3
+Hard|Solve for x: 9x + 50 = 54|1|2|-1|0|4
+Easy|What is the result of 20 + 50?|72|70|69|71|2
+Hard|Solve for x: 10x + 2 = 78|6|9|8|7|4
+Easy|What is the result of 12 + 40?|52|51|53|54|1
+Medium|Which number is divisible by 9 among the options?|64|66|65|63|4
+Hard|Solve for x: 7x + 14 = 17|2|-1|1|0|4
+Hard|Solve for x: 8x + 30 = 64|3|6|4|5|3
+Medium|Which number is divisible by 6 among the options?|80|81|78|79|3
+Easy|What is the result of 45 + 49?|93|95|96|94|4
+Easy|What is the result of 16 + 11?|28|29|27|26|3
+Hard|Solve for x: 6x + 48 = 92|6|7|9|8|2
+Medium|Which number is divisible by 9 among the options?|84|82|83|81|4
+Easy|What is the result of 43 + 40?|83|85|82|84|1
+Easy|What is the result of 30 + 23?|54|53|55|52|2
+Hard|Solve for x: 2x + 27 = 11|-8|-6|-9|-7|1
+Medium|Which number is divisible by 7 among the options?|73|70|71|72|2
+Easy|What is the result of 35 + 1?|36|37|35|38|1
+Medium|Which number is divisible by 10 among the options?|72|70|71|73|2
+Easy|What is the result of 14 + 23?|37|39|38|36|1
+Hard|Solve for x: 7x + 39 = 90|7|6|8|9|1
+Medium|Which number is divisible by 5 among the options?|66|65|67|68|2
+Medium|Which number is divisible by 8 among the options?|90|89|88|91|3
+Easy|What is the result of 6 + 25?|31|33|30|32|1
+Hard|Solve for x: 10x + 8 = 93|9|10|7|8|4
+Medium|Which number is divisible by 9 among the options?|66|65|63|64|3
+Medium|Which number is divisible by 7 among the options?|37|36|35|38|3
+Medium|Which number is divisible by 2 among the options?|101|100|103|102|2
+Easy|What is the result of 44 + 39?|84|83|82|85|2
+Medium|Which number is divisible by 10 among the options?|71|70|73|72|2
+Hard|Solve for x: 9x + 42 = 12|-5|-2|-4|-3|3
+Hard|Solve for x: 3x + 50 = 30|-8|-6|-5|-7|4
+Easy|What is the result of 23 + 27?|52|51|50|49|3
+Hard|Solve for x: 1x + 41 = 29|-11|-10|-12|-13|3
+Medium|Which number is divisible by 7 among the options?|10|7|8|9|2
+Medium|Which number is divisible by 8 among the options?|74|75|72|73|3
+Hard|Solve for x: 4x + 41 = 89|14|11|13|12|4
+Easy|What is the result of 30 + 44?|74|73|76|75|1
+Medium|Which number is divisible by 6 among the options?|6|8|9|7|1
+Hard|Solve for x: 1x + 15 = 86|72|73|71|70|3
+Hard|Solve for x: 4x + 11 = 21|4|2|3|1|2
+Medium|Which number is divisible by 9 among the options?|20|21|18|19|3
+Medium|Which number is divisible by 10 among the options?|10|12|13|11|1
+Medium|Which number is divisible by 5 among the options?|67|65|68|66|2
+Medium|Which number is divisible by 5 among the options?|75|78|77|76|1
+Easy|What is the result of 1 + 20?|21|20|22|23|1
+Medium|Which number is divisible by 5 among the options?|25|28|27|26|1
+Hard|Solve for x: 6x + 18 = 15|0|-1|1|-2|2
+Hard|Solve for x: 10x + 41 = 94|5|7|4|6|1
+Medium|Which number is divisible by 6 among the options?|57|55|56|54|4
+Hard|Solve for x: 10x + 5 = 20|3|1|0|2|2
+Easy|What is the result of 32 + 11?|43|44|42|45|1
+Medium|Which number is divisible by 6 among the options?|33|30|32|31|2
+Easy|What is the result of 47 + 30?|78|77|79|76|2
+Easy|What is the result of 13 + 49?|63|61|62|64|3
+Medium|Which number is divisible by 7 among the options?|91|92|93|94|1
+Medium|Which number is divisible by 7 among the options?|21|23|24|22|1
+Medium|Which number is divisible by 8 among the options?|56|57|59|58|1
+Easy|What is the result of 28 + 18?|48|46|47|45|2
+Hard|Solve for x: 7x + 2 = 83|12|11|10|13|2
+Easy|What is the result of 42 + 20?|61|63|64|62|4
+Hard|Solve for x: 1x + 2 = 91|90|91|88|89|4
+Medium|Which number is divisible by 9 among the options?|36|38|37|39|1
+Medium|Which number is divisible by 9 among the options?|66|64|63|65|3
+Hard|Solve for x: 5x + 15 = 41|6|5|4|7|2
+Hard|Solve for x: 1x + 30 = 8|-22|-21|-20|-23|1
+Hard|Solve for x: 6x + 11 = 49|8|7|5|6|4
+Easy|What is the result of 11 + 3?|14|13|15|16|1
+Easy|What is the result of 12 + 20?|34|32|31|33|2
+Medium|Which number is divisible by 8 among the options?|11|9|8|10|3
+Easy|What is the result of 42 + 21?|62|64|63|65|3
+Hard|Solve for x: 10x + 27 = 88|6|8|5|7|1
+Hard|Solve for x: 10x + 42 = 44|-1|0|1|2|2
+Easy|What is the result of 38 + 12?|50|51|49|52|1
+Hard|Solve for x: 9x + 47 = 39|-1|-2|1|0|1
+Easy|What is the result of 23 + 32?|56|55|54|57|2
+Hard|Solve for x: 6x + 31 = 21|-2|-1|-3|0|1
+Hard|Solve for x: 4x + 11 = 40|9|8|7|6|3
+Hard|Solve for x: 3x + 15 = 8|-3|-2|-4|-1|1
+Medium|Which number is divisible by 3 among the options?|23|24|22|21|4
+Medium|Which number is divisible by 7 among the options?|10|8|7|9|3
+Hard|Solve for x: 7x + 19 = 68|7|9|6|8|1
+Easy|What is the result of 34 + 21?|55|54|56|57|1
+Hard|Solve for x: 6x + 19 = 13|1|-2|0|-1|4
+Hard|Solve for x: 2x + 31 = 67|19|20|18|17|3
+Easy|What is the result of 13 + 23?|37|36|35|38|2
+Hard|Solve for x: 7x + 29 = 19|-3|-1|-2|0|3
+Easy|What is the result of 30 + 5?|35|37|34|36|1
+Hard|Solve for x: 2x + 26 = 34|5|4|3|6|2
+Hard|Solve for x: 7x + 8 = 61|8|6|7|9|3
+Hard|Solve for x: 2x + 19 = 51|17|16|18|15|2
+Hard|Solve for x: 6x + 33 = 98|12|9|10|11|3
+Medium|Which number is divisible by 5 among the options?|82|83|80|81|3
+Hard|Solve for x: 8x + 5 = 48|7|5|4|6|2
+Medium|Which number is divisible by 7 among the options?|87|86|84|85|3
+Easy|What is the result of 18 + 21?|38|39|41|40|2
+Easy|What is the result of 31 + 12?|43|42|44|45|1
+Hard|Solve for x: 6x + 23 = 62|8|7|5|6|4
+Easy|What is the result of 27 + 38?|64|67|65|66|3
+Hard|Solve for x: 3x + 18 = 40|7|9|8|6|1
+Medium|Which number is divisible by 6 among the options?|99|97|98|96|4
+Easy|What is the result of 23 + 43?|67|68|65|66|4
+Hard|Solve for x: 7x + 38 = 87|8|7|6|9|2
+Hard|Solve for x: 4x + 49 = 76|8|5|6|7|3
+Hard|Solve for x: 2x + 19 = 33|7|8|9|6|1
+Easy|What is the result of 23 + 42?|67|65|64|66|2
+Easy|What is the result of 49 + 16?|64|67|65|66|3
+Easy|What is the result of 46 + 44?|90|91|89|92|1
+Medium|Which number is divisible by 3 among the options?|72|74|73|75|1
+Medium|Which number is divisible by 6 among the options?|32|31|30|33|3
+Medium|Which number is divisible by 6 among the options?|48|51|50|49|1
+Easy|What is the result of 36 + 41?|77|78|79|76|1
+Hard|Solve for x: 1x + 23 = 90|66|68|69|67|4
+Medium|Which number is divisible by 3 among the options?|76|78|75|77|3
+Hard|Solve for x: 10x + 48 = 91|6|3|5|4|4
+Easy|What is the result of 24 + 30?|56|53|54|55|3
+Medium|Which number is divisible by 5 among the options?|28|25|27|26|2
+Hard|Solve for x: 3x + 15 = 10|-2|0|-1|-3|1
+Easy|What is the result of 38 + 35?|75|74|72|73|4
+Medium|Which number is divisible by 8 among the options?|40|41|42|43|1
+Hard|Solve for x: 7x + 19 = 22|1|-1|0|2|3
+Easy|What is the result of 16 + 31?|47|46|48|49|1
+Easy|What is the result of 35 + 28?|65|63|64|62|2
+Easy|What is the result of 22 + 21?|45|42|44|43|4
+Easy|What is the result of 46 + 30?|78|75|76|77|3
+Hard|Solve for x: 4x + 20 = 34|3|2|5|4|1
+Medium|Which number is divisible by 5 among the options?|73|71|70|72|3
+Medium|Which number is divisible by 8 among the options?|48|51|50|49|1
+Medium|Which number is divisible by 9 among the options?|72|73|74|75|1
+Medium|Which number is divisible by 10 among the options?|61|62|60|63|3
+Hard|Solve for x: 9x + 44 = 40|0|-1|1|-2|2
+Hard|Solve for x: 5x + 17 = 65|11|9|8|10|2
+Easy|What is the result of 20 + 40?|60|62|61|59|1
+Easy|What is the result of 12 + 38?|51|49|52|50|4
+Medium|Which number is divisible by 7 among the options?|84|85|86|87|1
+Hard|Solve for x: 1x + 32 = 4|-29|-28|-26|-27|2
+Hard|Solve for x: 6x + 3 = 42|8|7|5|6|4
+Easy|What is the result of 21 + 11?|34|31|33|32|4
+Easy|What is the result of 11 + 12?|23|25|24|22|1
+Hard|Solve for x: 8x + 37 = 37|2|1|0|-1|3
+Easy|What is the result of 44 + 36?|80|79|81|82|1
+Easy|What is the result of 42 + 43?|84|85|86|87|2
+Medium|Which number is divisible by 10 among the options?|70|73|71|72|1
+Easy|What is the result of 2 + 28?|29|31|30|32|3
+Medium|Which number is divisible by 3 among the options?|75|76|77|78|1
+Medium|Which number is divisible by 4 among the options?|89|90|88|91|3
+Medium|Which number is divisible by 5 among the options?|41|43|40|42|3
+Hard|Solve for x: 2x + 34 = 91|30|27|29|28|4
+Easy|What is the result of 19 + 42?|62|61|63|60|2
+Medium|Which number is divisible by 6 among the options?|68|67|69|66|4
+Easy|What is the result of 22 + 36?|57|58|60|59|2
+Easy|What is the result of 20 + 48?|68|67|69|70|1
+Hard|Solve for x: 2x + 30 = 38|6|4|5|3|2
+Easy|What is the result of 16 + 24?|39|42|41|40|4
+Medium|Which number is divisible by 3 among the options?|58|59|60|57|4
+Easy|What is the result of 11 + 50?|60|62|61|63|3
+Hard|Solve for x: 1x + 11 = 75|63|66|64|65|3
+Medium|Which number is divisible by 7 among the options?|16|17|14|15|3
+Medium|Which number is divisible by 6 among the options?|19|21|20|18|4
+Easy|What is the result of 13 + 16?|28|29|31|30|2
+Medium|Which number is divisible by 10 among the options?|73|72|70|71|3
+Medium|Which number is divisible by 5 among the options?|96|95|98|97|2
+Medium|Which number is divisible by 6 among the options?|51|49|48|50|3
+Hard|Solve for x: 7x + 10 = 43|4|6|5|3|1
+Easy|What is the result of 35 + 14?|48|51|50|49|4
+Hard|Solve for x: 6x + 24 = 85|9|10|11|12|2
+Easy|What is the result of 13 + 49?|61|63|62|64|3
+Hard|Solve for x: 2x + 22 = 16|-2|-4|-3|-1|3
+Easy|What is the result of 4 + 36?|41|42|40|39|3
+Hard|Solve for x: 2x + 47 = 29|-8|-9|-10|-7|2
+Medium|Which number is divisible by 7 among the options?|45|44|42|43|3
+Hard|Solve for x: 7x + 40 = 29|0|-1|-3|-2|4
+Medium|Which number is divisible by 7 among the options?|70|71|72|73|1
+Hard|Solve for x: 2x + 40 = 17|-10|-12|-13|-11|2
+Medium|Which number is divisible by 5 among the options?|22|21|20|23|3
+Easy|What is the result of 6 + 7?|14|15|12|13|4
+Easy|What is the result of 22 + 43?|65|64|67|66|1
+Easy|What is the result of 37 + 39?|75|77|78|76|4
+Easy|What is the result of 39 + 35?|73|74|75|76|2
+Hard|Solve for x: 3x + 48 = 75|9|10|8|11|1
+Medium|Which number is divisible by 5 among the options?|62|60|61|63|2
+Easy|What is the result of 5 + 5?|9|12|11|10|4
+Medium|Which number is divisible by 10 among the options?|20|22|23|21|1
+Hard|Solve for x: 10x + 43 = 32|-2|0|-3|-1|1
+Easy|What is the result of 37 + 41?|77|78|79|80|2
+Easy|What is the result of 30 + 11?|43|41|42|40|2
+Easy|What is the result of 49 + 8?|59|57|58|56|2
+Easy|What is the result of 2 + 40?|41|43|42|44|3
+Easy|What is the result of 49 + 23?|71|73|74|72|4
+Hard|Solve for x: 1x + 38 = 90|54|52|51|53|2
+Medium|Which number is divisible by 6 among the options?|33|32|30|31|3
+Easy|What is the result of 8 + 18?|27|26|28|25|2
+Medium|Which number is divisible by 5 among the options?|36|38|37|35|4
+Medium|Which number is divisible by 6 among the options?|38|37|36|39|3
+Medium|Which number is divisible by 6 among the options?|75|72|73|74|2
+Medium|Which number is divisible by 9 among the options?|38|37|36|39|3
+Easy|What is the result of 29 + 29?|58|57|60|59|1
+Easy|What is the result of 34 + 18?|51|52|54|53|2
